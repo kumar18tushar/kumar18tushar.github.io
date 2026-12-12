@@ -32,4 +32,4 @@ and it appears on the home page. Delete it to go back to text only.
 
 ## Deploy
 
-The live site is built from the `master` branch: pushing to it publishes.
+The live site is built from the `main` branch: pushing to it publishes.
