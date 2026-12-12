@@ -9,7 +9,7 @@ main {
   flex: 1;
   padding-block: 3.5rem 5rem;
 
-  @media (max-width: 36rem) { padding-block: 1.25rem 3.5rem; }
+  @media (max-width: 36rem) { padding-block: 0.25rem 3.5rem; }
 }
 
 .skip-link {
@@ -92,7 +92,7 @@ main {
 
   @media (max-width: 36rem) {
     flex-direction: column-reverse;
-    align-items: flex-start;
+    text-align: center;
 
     img { width: 6.5rem; height: 6.5rem; }
   }
