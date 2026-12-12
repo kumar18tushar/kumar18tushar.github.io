@@ -1,0 +1,6 @@
+<nav id="side-menu" class="side-menu" aria-label="Main" inert>
+  <p class="menu-title">{{ site.title }}</p>
+  <a href="{{ site.baseurl }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+  <a href="{{ site.baseurl }}/posts/"{% if page.url contains "/posts" %} aria-current="page"{% endif %}>All posts</a>
+  <a href="{{ site.baseurl }}/search/"{% if page.url == "/search/" %} aria-current="page"{% endif %}>Search</a>
+</nav>

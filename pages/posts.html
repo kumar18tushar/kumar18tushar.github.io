@@ -1,0 +1,21 @@
+---
+layout: default
+permalink: /posts/
+title: All posts
+---
+
+<div class="page-head">
+  <h1>All posts</h1>
+  <nav class="switch" aria-label="Group posts by">
+    <a href="{{ site.baseurl }}/posts/" aria-current="page">By year</a>
+    <a href="{{ site.baseurl }}/posts-by-categories/">By category</a>
+  </nav>
+</div>
+
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in years %}
+<section class="group">
+  <h2 id="{{ year.name }}-ref">{{ year.name }}</h2>
+  {% include post-list.html posts=year.items %}
+</section>
+{% endfor %}

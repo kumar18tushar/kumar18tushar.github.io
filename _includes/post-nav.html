@@ -1,0 +1,10 @@
+{% if page.previous or page.next %}
+<nav class="post-nav" aria-label="More posts">
+  {% if page.previous %}
+  <a rel="prev" href="{{ site.baseurl }}{{ page.previous.url }}"><span>Older</span>{{ page.previous.title }}</a>
+  {% endif %}
+  {% if page.next %}
+  <a rel="next" href="{{ site.baseurl }}{{ page.next.url }}"><span>Newer</span>{{ page.next.title }}</a>
+  {% endif %}
+</nav>
+{% endif %}

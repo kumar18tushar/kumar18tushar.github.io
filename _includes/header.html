@@ -1,14 +1,6 @@
-<nav id="my-menu">
-  <div>
-    <p>{{ site.title }}</p>
-
-    <ul class="pages">
-      <li><a href="{{ site.baseurl }}/"><i class="fa fa-home"></i> Home</a></li>
-      <li><a href="{{ site.baseurl }}/posts/"><i class="fa fa-archive"></i> All Posts</a></li>
-      <li><a href="{{ site.baseurl }}/search/"><i class="fa fa-search"></i> Search</a></li>
-    </ul>
-
-    {% include social_links.html %}
-  </div>
-</nav>
-<div class="menu-button" href="#menu"><i class="fa fa-bars"></i></div>
+<header class="site-header">
+  <button id="menu-button" class="menu-button" type="button" aria-label="Open menu" aria-controls="side-menu" aria-expanded="false">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 4h20M1 11h20M1 18h20"/></svg>
+  </button>
+  {% if page.url != "/" %}<a class="site-name" href="{{ site.baseurl }}/">{{ site.title }}</a>{% endif %}
+</header>

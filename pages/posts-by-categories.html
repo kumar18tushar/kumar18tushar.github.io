@@ -1,0 +1,21 @@
+---
+layout: default
+permalink: /posts-by-categories/
+title: Posts by category
+---
+
+<div class="page-head">
+  <h1>All posts</h1>
+  <nav class="switch" aria-label="Group posts by">
+    <a href="{{ site.baseurl }}/posts/">By year</a>
+    <a href="{{ site.baseurl }}/posts-by-categories/" aria-current="page">By category</a>
+  </nav>
+</div>
+
+{% for category in site.categories %}
+<section class="group">
+  <h2 id="{{ category[0] }}-ref">{{ category[0] | replace: "_", " " | replace: "-", " " }}</h2>
+  {% assign category_posts = category[1] %}
+  {% include post-list.html posts=category_posts %}
+</section>
+{% endfor %}

@@ -1,0 +1,21 @@
+.search-label {
+  display: block;
+  margin: 1.5rem 0 0.5rem;
+  color: var(--muted);
+}
+
+#search-input {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+  background: var(--deep);
+  color: var(--text);
+  font: inherit;
+}
+
+.post-list .empty {
+  display: block;
+  color: var(--muted);
+}

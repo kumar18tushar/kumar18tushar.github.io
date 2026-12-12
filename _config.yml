@@ -1,38 +1,41 @@
-# Site settings
-title: "kumar18tushar"
+# Site
+title: "Tushar Singh"
+description: "My Personal Blog"
 email: kumar18tushar@gmail.com
-description: "My Pesonal Blog"
+url: "http://kumar18tushar.github.io" # no trailing slash
 baseurl: ""
-url: "http://kumar18tushar.github.io/"
-title_description: 'Nocturnal | Bibliophile | Mathematician | Programmer | Anime Fanboy | Music Lover | Verse-Maker'
-title_image: "https://us.123rf.com/450wm/dxinerz/dxinerz1712/dxinerz171202720/92277772-nerdy-boy-in-hat.jpg?ver=6"
-google_analytics: "UA-128217400-1"
-disqus_account: 
 github_repository: https://github.com/kumar18tushar/kumar18tushar.github.io
-addthis_id: 
+
+# Home page (photo: add assets/images/profile.jpg or .png)
+title_description: "Grew up, stayed curious..."
 post_limit: 5
 
-# Social usernames/URLs
-twitter_username: 
-github_username:  kumar18tushar
-instagram_username: 
-reddit_username: 
-linkedin_link: 
-google_plus_link: //plus.google.com/116619499162789899432
-stackoverflow_link: https://stackoverflow.com/users/9677568/kumar18tushar
+# Social links (blank = hidden). Hidden for now; previous values are in the comments.
+facebook_link: # https://www.facebook.com/tushar.singh.56027281
+github_username: # kumar18tushar
+instagram_username:
+linkedin_link:
+reddit_username:
+stackoverflow_link: # https://stackoverflow.com/users/9677568/kumar18tushar
+twitter_username:
 xing_link:
-facebook_link: https://www.facebook.com/tushar.singh.56027281
+show_rss_link: false
 
-# Footer
-footer_left: "Made with <i class=\"fa fa-heart\"></i> by <a href=\"https://www.facebook.com/tushar.singh.56027281\">kumar18tushar</a>"
-footer_right: 
+# Integrations (blank = disabled)
+disqus_account:
+google_analytics: # GA4 measurement ID, e.g. G-XXXXXXXXXX
 
-# Build settings
+# Build
+timezone: UTC # post dates, and so post URLs, depend on this
+permalink: pretty
 markdown: kramdown
-
 kramdown:
   input: GFM
   syntax_highlighter: rouge
-
-permalink: pretty
-exclude: [vendor]
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - assets/favicons/README.md
+  - vendor

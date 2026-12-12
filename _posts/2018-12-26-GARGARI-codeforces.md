@@ -2,6 +2,7 @@
 layout:     post
 title:      Gargari And Bishop
 date:       2018-12-26 15:06
+permalink:  /greedy/2018/12/26/Gargari-And-Bishop-Div2(C)/
 summary:    Greedy and DP
 categories: Greedy
 thumbnail: cogs

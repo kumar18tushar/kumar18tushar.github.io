@@ -1,19 +1,18 @@
 <!DOCTYPE html>
-<html>
-
-    {% include head.html %}
-
-    <body>
-
-    {% include header.html %}
-
-    <div class="page-content">
-      <div class="wrap">
-      {{ content }}
-      </div>
+<html lang="en">
+  {% include head.html %}
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    {% include side-menu.html %}
+    <div id="page" class="page">
+      {% include header.html %}
+      <main id="content" class="wrap">
+        {{ content }}
+      </main>
+      {% include footer.html %}
+      <div id="menu-overlay" class="menu-overlay" hidden></div>
     </div>
-
-    {% include footer.html %}
-
-    </body>
+    <script src="{{ site.baseurl }}/assets/js/menu.js"></script>
+    {% include analytics.html %}
+  </body>
 </html>

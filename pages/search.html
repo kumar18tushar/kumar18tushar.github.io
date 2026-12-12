@@ -1,0 +1,24 @@
+---
+layout: default
+permalink: /search/
+title: Search
+---
+
+<h1>Search</h1>
+
+<label class="search-label" for="search-input">Find a post by title, category or tag</label>
+<input type="search" id="search-input" autocomplete="off">
+<ul id="results-container" class="post-list" aria-live="polite"></ul>
+
+<script src="{{ site.baseurl }}/assets/js/vendor/jekyll-search.js"></script>
+<script>
+  SimpleJekyllSearch.init({
+    searchInput: document.getElementById('search-input'),
+    resultsContainer: document.getElementById('results-container'),
+    dataSource: '{{ site.baseurl }}/search.json',
+    searchResultTemplate: '<li><a href="{url}">{title}</a></li>',
+    noResultsText: '<li class="empty">No posts match. Try a shorter word.</li>',
+    limit: 10,
+    fuzzy: false
+  })
+</script>

@@ -1,0 +1,8 @@
+{% comment %}
+  Loads MathJax only on pages containing LaTeX.
+  kramdown 2 turns $$...$$ into \(...\) (inline) or \[...\] (block).
+{% endcomment %}
+{% if content contains '\(' or content contains '\[' %}
+<script defer src="{{ site.baseurl }}/assets/js/math.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+{% endif %}

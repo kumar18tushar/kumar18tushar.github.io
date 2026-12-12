@@ -1,49 +1,22 @@
 ---
 layout: default
-make-smaller-titles: true
 ---
 
+{% assign photo = site.static_files | where: "basename", "profile" | first %}
+<section class="intro">
+  <div>
+    <h1>{{ site.title }}</h1>
+    {% assign tags = site.title_description | split: " | " %}
+    <p>{% for tag in tags %}<span>{{ tag }}{% unless forloop.last %} |{% endunless %}</span> {% endfor %}</p>
+  </div>
+  {% if photo %}<img src="{{ site.baseurl }}{{ photo.path }}" width="136" height="136" alt="Photo of {{ site.title }}">{% endif %}
+</section>
 
-<div class="container-fluid index">
-    <div class="row">
-
-        <div class="col-md-12 main content-panel">
-
-            <div class="gravatar">
-                <img src="{{ site.title_image }}" class="img-circle about-image" height="150" width="150" alt="{{ site.title }}" />
-            </div>
-
-            <h1 class="header author-header" itemprop="headline">{{ site.title }}</h1>
-
-            <div class="author-text">
-                {{ site.title_description }}
-            </div>
-
-            {% include social_links.html %}
-          </div>
-          <div class="col-md-12 main content-panel">
-
-            <div class="articles">
-
-              <h2>Latest Articles</h2>
-
-              <ul>
-                  {% for post in site.posts limit: site.post_limit %}
-
-                      <li>
-                          <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-                          <small class="hidden-xs">{{ post.date | date: "%B %-d, %Y" }}</small>
-                      </li>
-
-                  {% endfor %}
-                  <li>
-                      <small><i><a href="{{ site.baseurl }}/posts/">more...</a></i></small>
-                  </li>
-              </ul>
-
-            </div>
-
-        </div>
-
-    </div>
-</div>
+<section>
+  <div class="section-head">
+    <h2>Latest articles</h2>
+    <a href="{{ site.baseurl }}/posts/">All posts</a>
+  </div>
+  {% assign latest = site.posts | slice: 0, site.post_limit %}
+  {% include post-list.html posts=latest %}
+</section>
